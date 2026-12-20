@@ -6,6 +6,18 @@ Crossmodel Lab — chronology of product changes relevant to model access, inter
 
 OpenAI introduced Work as a separate experience for longer agentic tasks, alongside conversational Chat. Rollout varied by plan and platform.
 
+## 2026-11-14 — Claude participation discontinued in Crossmodel Lab
+
+### Documented project decision
+
+Claude (Anthropic) ceased to be a current AI collaborator on 14 November 2026. Earlier contributions and research attribution remain preserved in the project records.
+
+### User-side observation and research relevance
+
+The project curator identifies changes in access conditions and the economics of continued interaction as reasons for discontinuing use. This is a project-specific account, not an independently verified provider policy change or a claim about all Claude users. The case illustrates how access constraints can interrupt an established research collaboration independently of model capability.
+
+Source: [Crossmodel Lab README — Contributors and AI collaborators](../README.md#contributors-and-ai-collaborators). Retrospective context recorded on 20 December 2026.
+
 ## 2026-12-14 — Chat and Work unification
 
 ### Documented changes
