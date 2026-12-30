@@ -144,6 +144,8 @@ Naturalistic or small-sample observations that generate hypotheses, but are not 
 
 This includes follow-up work on limited-time interaction intent and branch-state effects.
 
+**Fictional thought experiment (30 December 2026):** [The Domestic Human / Домашний человек](exploratory/2026-12-30-the-domestic-human.md) — a role inversion of human–AI relationships; not an empirical study.
+
 **Proposed memory and canon cases (2 November 2026; not yet tested):**
 - **H1 — Memory/context boundaries:** [Claude Chat vs Claude Code and separate branches](exploratory/2026-11-02-claude-chat-code-memory-boundaries.md).
 - **H2 — Effects of canon/memory revisions:** [Q. two-sided conversational memory and canon revision in Qwen](exploratory/2026-11-02-qian-canon-card-revision.md) and [ChatGPT personalization/memory revisions](exploratory/2026-11-02-chatgpt-memory-revision-behavior.md).
